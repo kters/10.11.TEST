@@ -1,0 +1,81 @@
+body {
+  background-image: url('d.avif');
+    background-size: cover;
+    background-repeat: repeat;
+    background-position: center;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  background: #fc9ee4;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+nav li {
+  margin: 0;
+}
+
+nav a {
+  display: block;
+  color: #eb62cd;
+  padding: 14px 24px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #e943b1;
+}
+
+section {
+  margin: 40px auto;
+  width: 600px;
+}
+
+.formsection {
+  background: #000000;
+  border: 2px solid #131212;
+  border-radius: 10px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+fieldset {
+  border: 2px solid #000000;
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #5cb0ff;
+}
+
+legend {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+
+
+button[type="submit"] {
+  background: #fd9cf8;
+  color: #fff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 5px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+button[type="reset"] {
+  background: #ff62f2;
+  color: #222;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="file"] {
+  border: none;
+}

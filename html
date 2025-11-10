@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=600">
+  <title>Soutěž o nejlepšího draka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <ul>
+      <li><a href="#info">Informace o soutěži</a></li>
+      <li><a href="#prihlaska">Přihláška</a></li>
+    </ul>
+
+
+  <section id="info">
+    <h1>Soutěž o nejlepšího draka</h1>
+    <p>Zapojte se do soutěže o nejlepšího draka! Vyplňte všechny údaje v přihlášce.</p>
+  </section>
+
+  <section id="prihlaska" class="formsection">
+    <form action="mailto:mjirik@spskt.cz" method="post" enctype="text/plain">
+      <fieldset>
+       
+        <legend>Přihláška draka</legend>
+        <label>Jméno draka: <input type="text" name="jmeno" required></label><br>
+        <label>Pohlaví:
+        
+            <input type="radio" name="pohlavi" value="samec" required> Samec
+          <input type="radio" name="pohlavi" value="samice"> Samice
+        </label><br>
+       
+        <label>Datum narození: <input type="date" 
+            name="narozeni" min="2015-01-01" required></label><br>
+        
+        <label>Barva šupin: <input type="color" 
+            name="barva" required></label><br>
+        
+        <label>Počet sežraných osob: <input type="number" 
+            name="osoby" min="0" max="10000" required></label><br>
+        
+        <label>Délka ohnivého dechu (m): <input type="range" 
+            name="dech" min="0" max="100"></label><br>
+       
+        <label>Ochranný štít: <input type="checkbox" 
+            name="stit"></label><br>
+       
+        <label>Kód leteckého draka: <input type="text" 
+            name="kod" pattern="[A-Z]{2}-\d{7}_PL" required placeholder="CZ-46T6782B_PL"></label><br>
+       
+        <label>Obrázek draka: <input type="file" 
+            name="obrazek" accept="image/*"></label><br>
+      
+        <label>Souhlasím s pravidly <input type="checkbox" 
+            name="souhlas" required></label><br>
+       
+        <label>Plivání ohně na cíl: <input type="text" 
+            name="plivani"></label><br>
+      </fieldset>
+
+      <fieldset class="vizual">
+        <legend>Vizuální identita</legend>
+        <label>Povinný účet: <input type="email" name="ucet" required></label><br>
+        <label>Povinný s nápovědou: <input type="text" name="napoveda" placeholder="ohnivy@drak.cz" required></label><br>
+        <label>Značky jury: <input type="text" name="jury"></label><br>
+      </fieldset>
+
+    
+ <button type="submit">Odeslat přihlášku</button>
+      <button type="reset">Reset</button>
+
+    </form>
+  </section>
+</body>
+</html>
